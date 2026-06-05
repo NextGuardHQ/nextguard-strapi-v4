@@ -1,0 +1,27 @@
+{
+  "name": "nextguard-strapi-plugin",
+  "version": "1.0.0",
+  "description": "NextGuard CVE monitoring plugin for Strapi 4",
+  "license": "MIT",
+  "strapi": {
+    "kind": "plugin",
+    "name": "nextguard",
+    "displayName": "NextGuard",
+    "description": "Continuous CVE monitoring for your Strapi packages"
+  },
+  "main": "./strapi-server.js",
+  "module": "./strapi-admin.js",
+  "exports": {
+    "./strapi-server": "./strapi-server.js",
+    "./strapi-admin":  "./strapi-admin.js"
+  },
+  "peerDependencies": {
+    "@strapi/strapi": "^4.0.0"
+  },
+  "devDependencies": {
+    "@strapi/design-system": "^1.0.0",
+    "@strapi/helper-plugin": "^4.0.0",
+    "react": "^17.0.0 || ^18.0.0"
+  },
+  "keywords": ["strapi", "strapi-plugin", "nextguard", "security", "cve"]
+}
