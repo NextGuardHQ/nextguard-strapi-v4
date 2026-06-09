@@ -10,6 +10,12 @@ module.exports = {
       config : { policies: ['admin::isAuthenticatedAdmin'] },
     },
     {
+      method : 'GET',
+      path   : '/plans',
+      handler: 'settings.getPlans',
+      config : { policies: ['admin::isAuthenticatedAdmin'] },
+    },
+    {
       method : 'POST',
       path   : '/request-code',
       handler: 'settings.requestCode',
